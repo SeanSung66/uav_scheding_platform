@@ -183,29 +183,6 @@ const router = new VueRouter({
   routes,
 });
 
-router.beforeEach((to, from, next) => {
-  if (localStorage.getItem("auth")) {
-    const subMenu = JSON.parse(localStorage.getItem("auth")).find(
-      (item) => item.url === to.name
-    );
-    const subMenuLists = subMenu ? subMenu.subMenuLists : [];
-    localStorage.setItem("subMenuAuth", JSON.stringify(subMenuLists));
-  }
-
-  if (to.meta.requireAuth) {
-    if (sessionStorage.getItem("token")) {
-      next();
-    } else {
-      next({
-        path: "login",
-        query: { redirect: to.fullPath },
-      });
-    }
-  } else {
-    next();
-  }
-});
-
 router.afterEach( route => {
   window.document.documentElement.setAttribute( "data-theme", localStorage.getItem('themes') || 'green')
 })

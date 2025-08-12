@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "serve": "vue-cli-service serve --mode=development",
-    "build": "vue-cli-service build --mode=production",
-    "test": "vue-cli-service serve --mode=test",
+    "serve": "export NODE_OPTIONS=--openssl-legacy-provider && vue-cli-service serve --mode=development",
+    "build": "export NODE_OPTIONS=--openssl-legacy-provider && vue-cli-service build --mode=production",
+    "test": "export NODE_OPTIONS=--openssl-legacy-provider && vue-cli-service serve --mode=test",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
@@ -72,7 +72,8 @@
     "babel-preset-env": "^1.7.0",
     "eslint": "^6.7.2",
     "eslint-plugin-vue": "^6.2.2",
-    "node-sass": "^4.14.1",
+    "mockjs": "^1.1.0",
+    "sass": "^1.32.13",
     "sass-loader": "^10.0.5",
     "uglifyjs-webpack-plugin": "^2.2.0",
     "vue-template-compiler": "^2.6.11"

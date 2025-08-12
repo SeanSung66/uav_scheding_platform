@@ -1,9 +1,23 @@
-// import Mock from 'mockjs';
+import Mock from 'mockjs';
 
-// Mock.mock('/nest-api/user/login', {
-//     "status": 0,
-//     "data": {
-//         "id|1-3": 12,
-//         "username": '@cname'
-//     }
-// })
+// Mock the login request
+Mock.mock('/nest-api/user/login', 'post', {
+    "code": 200,
+    "message": "success",
+    "data": {
+        "token": "mock-token-12345"
+    }
+});
+
+// Mock any other API request
+Mock.mock(RegExp('.*'), 'get', {
+    "code": 200,
+    "message": "success",
+    "data": {}
+});
+
+Mock.mock(RegExp('.*'), 'post', {
+    "code": 200,
+    "message": "success",
+    "data": {}
+});

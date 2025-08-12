@@ -1,0 +1,5 @@
+
+> uni-uav-cms@0.1.0 serve
+> export NODE_OPTIONS=--openssl-legacy-provider && vue-cli-service serve --mode=development
+
+ INFO  Starting development server...
