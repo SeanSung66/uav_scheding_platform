@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="icon_关闭" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebebeb;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #1CC1FF;
+      }
+    </style>
+  </defs>
+  <rect id="_64" data-name="64" class="cls-1" width="16" height="16"></rect>
+  <g id="组_6" data-name="组 6" transform="translate(1 1)">
+    <path id="路径_8" data-name="路径 8" class="cls-2" d="M257,393a7,7,0,1,0,7,7A7.008,7.008,0,0,0,257,393Zm0,13a6,6,0,1,1,6-6A6.007,6.007,0,0,1,257,406Z" transform="translate(-250 -393)"></path>
+    <path id="路径_9" data-name="路径 9" class="cls-2" d="M272.354,410.147a.5.5,0,0,0-.707,0l-1.9,1.9-1.9-1.9a.5.5,0,0,0-.707.707l1.9,1.9-1.9,1.9a.5.5,0,1,0,.707.707l1.9-1.9,1.9,1.9a.5.5,0,0,0,.707-.707l-1.9-1.9,1.9-1.9A.5.5,0,0,0,272.354,410.147Z" transform="translate(-262.75 -405.75)"></path>
+  </g>
+</svg>

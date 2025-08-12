@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="62" viewBox="0 0 36 62" fill="none">
+  <path d="M36 0V31H25V9L34 0H36Z" fill="#051D28" fill-opacity="0.8"></path>
+  <path d="M25 9V31H26V11L36 1V0H34L25 9Z" fill="#1CC1FF" fill-opacity="0.6"></path>
+  <path d="M12 0H34L25 9V31H0V12L12 0Z" fill="#051D28" fill-opacity="0.8"></path>
+  <path d="M12 0H34L33 1H14L1 14V31H0V12L12 0Z" fill="#1CC1FF" fill-opacity="0.6"></path>
+  <path d="M3 20L1 18V31H3V20Z" fill="#1CC1FF" fill-opacity="0.6"></path>
+  <path d="M16 1H18L15 4H13L16 1Z" fill="#FFDD00" fill-opacity="0.4"></path>
+  <path d="M20 1H22L19 4H17L20 1Z" fill="#FFDD00" fill-opacity="0.4"></path>
+  <path d="M24 1H26L23 4H21L24 1Z" fill="#FFDD00" fill-opacity="0.4"></path>
+  <path d="M28 1H30L27 4H25L28 1Z" fill="#FFDD00" fill-opacity="0.4"></path>
+  <path d="M36 62V31H25V53L34 62H36Z" fill="#051D28" fill-opacity="0.8"></path>
+  <path d="M25 53V31H26V51L36 61V62H34L25 53Z" fill="#1CC1FF" fill-opacity="0.6"></path>
+  <path d="M12 62H34L25 53V31H0V50L12 62Z" fill="#051D28" fill-opacity="0.8"></path>
+  <path d="M12 62H34L33 61H14L1 48V31H0V50L12 62Z" fill="#1CC1FF" fill-opacity="0.6"></path>
+  <path d="M3 42L1 44V31H3V42Z" fill="#1CC1FF" fill-opacity="0.6"></path>
+  <path d="M16 61H18L15 58H13L16 61Z" fill="#FFDD00" fill-opacity="0.4"></path>
+  <path d="M20 61H22L19 58H17L20 61Z" fill="#FFDD00" fill-opacity="0.4"></path>
+  <path d="M24 61H26L23 58H21L24 61Z" fill="#FFDD00" fill-opacity="0.4"></path>
+  <path d="M28 61H30L27 58H25L28 61Z" fill="#FFDD00" fill-opacity="0.4"></path>
+</svg>

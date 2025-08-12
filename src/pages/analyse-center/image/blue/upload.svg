@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebebeb;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #1CC1FF;
+        stroke: rgba(0,0,0,0);
+      }
+    </style>
+  </defs>
+  <g id="icon_本地上传" transform="translate(-597 -217)">
+    <rect id="_64" data-name="64" class="cls-1" width="16" height="16" transform="translate(597 217)"/>
+    <g id="组_167" data-name="组 167" transform="translate(598 219.5)">
+      <path id="路径_176" data-name="路径 176" class="cls-2" d="M1122,183.5h-4.793L1116,182.293a.993.993,0,0,0-.707-.293H1110a1,1,0,0,0-1,1v9a1,1,0,0,0,1,1h3.25a.5.5,0,0,0,0-1H1110v-9h5.293l1.207,1.207a.993.993,0,0,0,.707.293H1122V192h-3.25a.5.5,0,0,0,0,1H1122a1,1,0,0,0,1-1v-7.5A1,1,0,0,0,1122,183.5Z" transform="translate(-1109 -182)"/>
+      <path id="路径_177" data-name="路径 177" class="cls-2" d="M1130.5,202.5a.5.5,0,0,0,.353-.854l-2.5-2.5a.5.5,0,0,0-.707,0l-2.5,2.5a.5.5,0,0,0,.707.707l1.647-1.646v4.543a.5.5,0,0,0,1,0v-4.543l1.646,1.646A.5.5,0,0,0,1130.5,202.5Z" transform="translate(-1121 -194.75)"/>
+    </g>
+  </g>
+</svg>

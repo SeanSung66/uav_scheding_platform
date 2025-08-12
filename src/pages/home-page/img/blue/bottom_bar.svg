@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="56" viewBox="0 0 1920 56">
+  <defs>
+    <style>
+      .cls-1, .cls-8 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: rgba(5,29,40,0.8);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        clip-path: url(#clip-path);
+      }
+
+      .cls-5 {
+        fill: #1cc1ff;
+      }
+
+      .cls-6 {
+        fill: rgba(28,193,255,0.8);
+      }
+
+      .cls-7 {
+        fill: rgba(28,193,255,0.4);
+      }
+
+      .cls-9 {
+        fill: rgba(16,255,242,0.6);
+      }
+
+      .cls-10 {
+        fill: rgba(28,193,255,0.2);
+      }
+
+      .cls-11 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-12, .cls-13 {
+        stroke: none;
+      }
+
+      .cls-13 {
+        fill: rgba(28,193,255,0.4);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0.528" y1="1" x2="0.528" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#1cc1ff" stop-opacity="0.2"></stop>
+      <stop offset="1" stop-color="#1cc1ff" stop-opacity="0"></stop>
+    </linearGradient>
+    <clipPath id="clip-path">
+      <rect class="cls-1" width="352" height="2"></rect>
+    </clipPath>
+    <linearGradient id="linear-gradient-2" x1="0.472" y1="1" x2="0.472" y2="0" xlink:href="#linear-gradient"></linearGradient>
+  </defs>
+  <g id="底部操作栏背景" transform="translate(0 -1024)">
+    <g id="L">
+      <path id="路径_1403" data-name="路径 1403" class="cls-2" d="M-515-1217v-39h0l15,15h346l6-6h96l26-26H380l4,4h61v52Z" transform="translate(515 2297)"></path>
+      <path id="路径_1453" data-name="路径 1453" class="cls-3" d="M-515-1217v-39h0l15,15h346l6-6h96l26-26H380l4,4h61v52Z" transform="translate(515 2297)"></path>
+      <g id="重复网格_95" data-name="重复网格 95" class="cls-4" transform="translate(15 1065)">
+        <g transform="translate(-298 -78)">
+          <path id="路径_1332" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-292 -78)">
+          <path id="路径_1332-2" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-286 -78)">
+          <path id="路径_1332-3" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-280 -78)">
+          <path id="路径_1332-4" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-274 -78)">
+          <path id="路径_1332-5" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-268 -78)">
+          <path id="路径_1332-6" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-262 -78)">
+          <path id="路径_1332-7" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-256 -78)">
+          <path id="路径_1332-8" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-250 -78)">
+          <path id="路径_1332-9" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-244 -78)">
+          <path id="路径_1332-10" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-238 -78)">
+          <path id="路径_1332-11" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-232 -78)">
+          <path id="路径_1332-12" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-226 -78)">
+          <path id="路径_1332-13" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-220 -78)">
+          <path id="路径_1332-14" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-214 -78)">
+          <path id="路径_1332-15" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-208 -78)">
+          <path id="路径_1332-16" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-202 -78)">
+          <path id="路径_1332-17" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-196 -78)">
+          <path id="路径_1332-18" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-190 -78)">
+          <path id="路径_1332-19" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-184 -78)">
+          <path id="路径_1332-20" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-178 -78)">
+          <path id="路径_1332-21" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-172 -78)">
+          <path id="路径_1332-22" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-166 -78)">
+          <path id="路径_1332-23" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-160 -78)">
+          <path id="路径_1332-24" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-154 -78)">
+          <path id="路径_1332-25" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-148 -78)">
+          <path id="路径_1332-26" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-142 -78)">
+          <path id="路径_1332-27" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-136 -78)">
+          <path id="路径_1332-28" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-130 -78)">
+          <path id="路径_1332-29" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-124 -78)">
+          <path id="路径_1332-30" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-118 -78)">
+          <path id="路径_1332-31" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-112 -78)">
+          <path id="路径_1332-32" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-106 -78)">
+          <path id="路径_1332-33" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-100 -78)">
+          <path id="路径_1332-34" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-94 -78)">
+          <path id="路径_1332-35" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-88 -78)">
+          <path id="路径_1332-36" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-82 -78)">
+          <path id="路径_1332-37" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-76 -78)">
+          <path id="路径_1332-38" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-70 -78)">
+          <path id="路径_1332-39" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-64 -78)">
+          <path id="路径_1332-40" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-58 -78)">
+          <path id="路径_1332-41" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-52 -78)">
+          <path id="路径_1332-42" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-46 -78)">
+          <path id="路径_1332-43" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-40 -78)">
+          <path id="路径_1332-44" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-34 -78)">
+          <path id="路径_1332-45" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-28 -78)">
+          <path id="路径_1332-46" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-22 -78)">
+          <path id="路径_1332-47" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-16 -78)">
+          <path id="路径_1332-48" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-10 -78)">
+          <path id="路径_1332-49" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-4 -78)">
+          <path id="路径_1332-50" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(2 -78)">
+          <path id="路径_1332-51" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(8 -78)">
+          <path id="路径_1332-52" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(14 -78)">
+          <path id="路径_1332-53" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(20 -78)">
+          <path id="路径_1332-54" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(26 -78)">
+          <path id="路径_1332-55" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(32 -78)">
+          <path id="路径_1332-56" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(38 -78)">
+          <path id="路径_1332-57" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(44 -78)">
+          <path id="路径_1332-58" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(50 -78)">
+          <path id="路径_1332-59" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+      </g>
+      <path id="路径_1407" data-name="路径 1407" class="cls-6" d="M515,2316l14,14H877l6-6h96l26-26h403l4,4h63v-1h-61l-4-4H1004l-26,26H882l-6,6H530l-15-15Z" transform="translate(-515 -1273)"></path>
+      <path id="路径_1410" data-name="路径 1410" class="cls-7" d="M515,2330l16,16h87l7,7H533l-18-18Z" transform="translate(-515 -1273)"></path>
+      <path id="路径_1412" data-name="路径 1412" class="cls-5" d="M519,2345v5h5Z" transform="translate(-516 -1273)"></path>
+      <g id="路径_1413" data-name="路径 1413" class="cls-8" transform="translate(87 1073)">
+        <path class="cls-12" d="M16,0H284l7,7H23Z"></path>
+        <path class="cls-13" d="M 18.41421508789063 1 L 23.41421508789063 6 L 288.5857849121094 6 L 283.5857849121094 1 L 18.41421508789063 1 M 16 0 L 284 0 L 291 7 L 23 7 L 16 0 Z"></path>
+      </g>
+      <g id="组_6192" data-name="组 6192" transform="translate(1)">
+        <g id="路径_1414" data-name="路径 1414" class="cls-8" transform="translate(-518.5 -1273.5)">
+          <path class="cls-12" d="M898.5,2333.5l-6,6,6,6,6-6Z"></path>
+          <path class="cls-13" d="M 898.5 2334.914306640625 L 893.9142456054688 2339.5 L 898.5 2344.085693359375 L 903.0857543945313 2339.5 L 898.5 2334.914306640625 M 898.5 2333.5 L 904.5 2339.5 L 898.5 2345.5 L 892.5 2339.5 L 898.5 2333.5 Z"></path>
+        </g>
+        <path id="路径_1428" data-name="路径 1428" class="cls-9" d="M894.5,2333.5l-2,2,2,2,2-2Z" transform="translate(-514.5 -1269.5)"></path>
+      </g>
+      <path id="路径_1426" data-name="路径 1426" class="cls-7" d="M856.5,2333.5l-4-4h2l3,3h176l1,1Z" transform="translate(-137.5 -1304.5)"></path>
+      <g id="组_6193" data-name="组 6193" transform="translate(50)">
+        <path id="路径_1415" data-name="路径 1415" class="cls-10" d="M851,2335l4,4h73l16-16h45l9,9h27l3-3H996l-8-8H945l-17,17H856l-3-3Z" transform="translate(-510 -1275)"></path>
+        <path id="路径_1416" data-name="路径 1416" class="cls-10" d="M855,2337.5l-4,4h2l3-3h75l9-9h51l7,7h28l5-5h-3l-4,4H998l-8-8H941l-10,10Z" transform="translate(-510 -1269.5)"></path>
+        <path id="路径_1418" data-name="路径 1418" class="cls-5" d="M1028.5,2333.5l3-3h3l-3,3Z" transform="translate(-507.5 -1276.5)"></path>
+        <path id="路径_1440" data-name="路径 1440" class="cls-5" d="M1028.5,2331.5l-1-1h5l1,1Z" transform="translate(-513.5 -1293.5)"></path>
+        <path id="路径_1429" data-name="路径 1429" class="cls-10" d="M1000.5,2333.5l1-1h65l-1,1Z" transform="translate(-558.5 -1295.5)"></path>
+        <path id="路径_1421" data-name="路径 1421" class="cls-5" d="M1000,2320v1l2,2v-1Z" transform="translate(-521 -1273)"></path>
+        <path id="路径_1422" data-name="路径 1422" class="cls-5" d="M1000,2320v1l2,2v-1Z" transform="translate(-517 -1269)"></path>
+        <path id="路径_1423" data-name="路径 1423" class="cls-5" d="M1000,2320v1l2,2v-1Z" transform="translate(-517 -1259)"></path>
+        <path id="路径_1419" data-name="路径 1419" class="cls-5" d="M1028.5,2332.5l2-2h2l-2,2Z" transform="translate(-687.5 -1260.5)"></path>
+        <path id="路径_1420" data-name="路径 1420" class="cls-5" d="M1032.5,2332.5l-2-2h2l2,2Z" transform="translate(-689.5 -1270.5)"></path>
+        <path id="路径_1432" data-name="路径 1432" class="cls-5" d="M1000,2320v1l2,2v-1Z" transform="translate(2748.5 61.5) rotate(90)"></path>
+      </g>
+      <path id="路径_1441" data-name="路径 1441" class="cls-7" d="M948,2315h16l5-5H957l-4,4h-4Z" transform="translate(-463 -1285)"></path>
+      <path id="路径_1449" data-name="路径 1449" class="cls-5" d="M-2-1V1L-4,3V1Z" transform="translate(720 1031) rotate(90)"></path>
+      <path id="路径_1450" data-name="路径 1450" class="cls-7" d="M-24,0H217V1H-23l-3,3h-2Z" transform="translate(743 1076)"></path>
+      <path id="路径_1451" data-name="路径 1451" class="cls-5" d="M-2-1H4L2,1H0Z" transform="translate(821 1077)"></path>
+      <path id="路径_1452" data-name="路径 1452" class="cls-5" d="M-2-1H0L-2,1H-4Z" transform="translate(721 1077)"></path>
+    </g>
+    <g id="R" transform="translate(960 1024)">
+      <path id="路径_1403-2" data-name="路径 1403" class="cls-2" d="M445-1217v-39h0l-15,15H84l-6-6H-18l-26-26H-450l-4,4h-61v52Z" transform="translate(515 1273)"></path>
+      <path id="路径_1453-2" data-name="路径 1453" class="cls-11" d="M445-1217v-39h0l-15,15H84l-6-6H-18l-26-26H-450l-4,4h-61v52Z" transform="translate(515 1273)"></path>
+      <g id="重复网格_95-2" data-name="重复网格 95" class="cls-4" transform="translate(593 41)">
+        <g transform="translate(-298 -78)">
+          <path id="路径_1332-60" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-292 -78)">
+          <path id="路径_1332-61" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-286 -78)">
+          <path id="路径_1332-62" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-280 -78)">
+          <path id="路径_1332-63" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-274 -78)">
+          <path id="路径_1332-64" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-268 -78)">
+          <path id="路径_1332-65" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-262 -78)">
+          <path id="路径_1332-66" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-256 -78)">
+          <path id="路径_1332-67" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-250 -78)">
+          <path id="路径_1332-68" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-244 -78)">
+          <path id="路径_1332-69" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-238 -78)">
+          <path id="路径_1332-70" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-232 -78)">
+          <path id="路径_1332-71" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-226 -78)">
+          <path id="路径_1332-72" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-220 -78)">
+          <path id="路径_1332-73" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-214 -78)">
+          <path id="路径_1332-74" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-208 -78)">
+          <path id="路径_1332-75" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-202 -78)">
+          <path id="路径_1332-76" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-196 -78)">
+          <path id="路径_1332-77" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-190 -78)">
+          <path id="路径_1332-78" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-184 -78)">
+          <path id="路径_1332-79" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-178 -78)">
+          <path id="路径_1332-80" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-172 -78)">
+          <path id="路径_1332-81" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-166 -78)">
+          <path id="路径_1332-82" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-160 -78)">
+          <path id="路径_1332-83" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-154 -78)">
+          <path id="路径_1332-84" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-148 -78)">
+          <path id="路径_1332-85" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-142 -78)">
+          <path id="路径_1332-86" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-136 -78)">
+          <path id="路径_1332-87" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-130 -78)">
+          <path id="路径_1332-88" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-124 -78)">
+          <path id="路径_1332-89" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-118 -78)">
+          <path id="路径_1332-90" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-112 -78)">
+          <path id="路径_1332-91" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-106 -78)">
+          <path id="路径_1332-92" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-100 -78)">
+          <path id="路径_1332-93" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-94 -78)">
+          <path id="路径_1332-94" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-88 -78)">
+          <path id="路径_1332-95" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-82 -78)">
+          <path id="路径_1332-96" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-76 -78)">
+          <path id="路径_1332-97" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-70 -78)">
+          <path id="路径_1332-98" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-64 -78)">
+          <path id="路径_1332-99" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-58 -78)">
+          <path id="路径_1332-100" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-52 -78)">
+          <path id="路径_1332-101" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-46 -78)">
+          <path id="路径_1332-102" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-40 -78)">
+          <path id="路径_1332-103" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-34 -78)">
+          <path id="路径_1332-104" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-28 -78)">
+          <path id="路径_1332-105" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-22 -78)">
+          <path id="路径_1332-106" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-16 -78)">
+          <path id="路径_1332-107" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-10 -78)">
+          <path id="路径_1332-108" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(-4 -78)">
+          <path id="路径_1332-109" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(2 -78)">
+          <path id="路径_1332-110" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(8 -78)">
+          <path id="路径_1332-111" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(14 -78)">
+          <path id="路径_1332-112" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(20 -78)">
+          <path id="路径_1332-113" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(26 -78)">
+          <path id="路径_1332-114" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(32 -78)">
+          <path id="路径_1332-115" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(38 -78)">
+          <path id="路径_1332-116" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(44 -78)">
+          <path id="路径_1332-117" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+        <g transform="translate(50 -78)">
+          <path id="路径_1332-118" data-name="路径 1332" class="cls-5" d="M2-1H4V0H1Z" transform="translate(298 79)"></path>
+        </g>
+      </g>
+      <path id="路径_1407-2" data-name="路径 1407" class="cls-6" d="M1475,2316l-14,14H1113l-6-6h-96l-26-26H582l-4,4H515v-1h61l4-4H986l26,26h96l6,6h346l15-15Z" transform="translate(-515 -2297)"></path>
+      <path id="路径_1410-2" data-name="路径 1410" class="cls-7" d="M625,2330l-16,16H522l-7,7h92l18-18Z" transform="translate(335 -2297)"></path>
+      <path id="路径_1412-2" data-name="路径 1412" class="cls-5" d="M524,2345v5h-5Z" transform="translate(433 -2297)"></path>
+      <g id="路径_1413-2" data-name="路径 1413" class="cls-8" transform="translate(566 49)">
+        <path class="cls-12" d="M291,0H23L16,7H284Z"></path>
+        <path class="cls-13" d="M 23.41421508789063 0.9999923706054688 L 18.41421508789063 5.999992370605469 L 283.5857849121094 5.999992370605469 L 288.5857849121094 0.9999923706054688 L 23.41421508789063 0.9999923706054688 M 23 -7.62939453125e-06 L 291 -7.62939453125e-06 L 284 6.999992370605469 L 16 6.999992370605469 L 23 -7.62939453125e-06 Z"></path>
+      </g>
+      <g id="组_6192-2" data-name="组 6192" transform="translate(573 36)">
+        <g id="路径_1414-2" data-name="路径 1414" class="cls-8" transform="translate(-892.5 -2333.5)">
+          <path class="cls-12" d="M898.5,2333.5l6,6-6,6-6-6Z"></path>
+          <path class="cls-13" d="M 898.5 2334.914306640625 L 893.9142456054688 2339.5 L 898.5 2344.085693359375 L 903.0857543945313 2339.5 L 898.5 2334.914306640625 M 898.5 2333.5 L 904.5 2339.5 L 898.5 2345.5 L 892.5 2339.5 L 898.5 2333.5 Z"></path>
+        </g>
+        <path id="路径_1428-2" data-name="路径 1428" class="cls-9" d="M894.5,2333.5l2,2-2,2-2-2Z" transform="translate(-888.5 -2329.5)"></path>
+      </g>
+      <path id="路径_1426-2" data-name="路径 1426" class="cls-7" d="M1030.5,2333.5l4-4h-2l-3,3h-176l-1,1Z" transform="translate(-789.5 -2328.5)"></path>
+      <g id="组_6193-2" data-name="组 6193" transform="translate(383 13)">
+        <path id="路径_1415-2" data-name="路径 1415" class="cls-10" d="M1028,2335l-4,4H951l-16-16H890l-9,9H854l-3-3h32l8-8h43l17,17h72l3-3Z" transform="translate(-842 -2312)"></path>
+        <path id="路径_1416-2" data-name="路径 1416" class="cls-10" d="M1027,2337.5l4,4h-2l-3-3H951l-9-9H891l-7,7H856l-5-5h3l4,4h26l8-8h49l10,10Z" transform="translate(-845 -2306.5)"></path>
+        <path id="路径_1418-2" data-name="路径 1418" class="cls-5" d="M1034.5,2333.5l-3-3h-3l3,3Z" transform="translate(-1028.5 -2313.5)"></path>
+        <path id="路径_1440-2" data-name="路径 1440" class="cls-5" d="M1032.5,2331.5l1-1h-5l-1,1Z" transform="translate(-1020.5 -2330.5)"></path>
+        <path id="路径_1429-2" data-name="路径 1429" class="cls-10" d="M1066.5,2333.5l-1-1h-65l1,1Z" transform="translate(-981.5 -2332.5)"></path>
+        <path id="路径_1421-2" data-name="路径 1421" class="cls-5" d="M1002,2320v1l-2,2v-1Z" transform="translate(-954 -2310)"></path>
+        <path id="路径_1422-2" data-name="路径 1422" class="cls-5" d="M1002,2320v1l-2,2v-1Z" transform="translate(-958 -2306)"></path>
+        <path id="路径_1423-2" data-name="路径 1423" class="cls-5" d="M1002,2320v1l-2,2v-1Z" transform="translate(-958 -2296)"></path>
+        <path id="路径_1419-2" data-name="路径 1419" class="cls-5" d="M1032.5,2332.5l-2-2h-2l2,2Z" transform="translate(-846.5 -2297.5)"></path>
+        <path id="路径_1420-2" data-name="路径 1420" class="cls-5" d="M1032.5,2332.5l2-2h-2l-2,2Z" transform="translate(-848.5 -2307.5)"></path>
+        <path id="路径_1432-2" data-name="路径 1432" class="cls-5" d="M0,3V2L2,0V1Z" transform="translate(101.5 24.5) rotate(90)"></path>
+      </g>
+      <path id="路径_1441-2" data-name="路径 1441" class="cls-7" d="M969,2315H953l-5-5h12l4,4h4Z" transform="translate(-494 -2309)"></path>
+      <path id="路径_1449-2" data-name="路径 1449" class="cls-5" d="M2,4V2L0,0V2Z" transform="translate(243 3) rotate(90)"></path>
+      <path id="路径_1450-2" data-name="路径 1450" class="cls-7" d="M213,0H-28V1H212l3,3h2Z" transform="translate(28 52)"></path>
+      <path id="路径_1451-2" data-name="路径 1451" class="cls-5" d="M4-1H-2L0,1H2Z" transform="translate(137 53)"></path>
+      <path id="路径_1452-2" data-name="路径 1452" class="cls-5" d="M-2-1H-4l2,2H0Z" transform="translate(243 53)"></path>
+    </g>
+  </g>
+</svg>

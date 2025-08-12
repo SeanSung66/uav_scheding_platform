@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="38" height="10" viewBox="0 0 38 10">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: rgba(255,255,255,0.4);
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <path id="路径_1529" data-name="路径 1529" class="cls-1" d="M2743.5,372.5v9h36v-9" transform="translate(2780.5 382.5) rotate(180)"/>
+</svg>

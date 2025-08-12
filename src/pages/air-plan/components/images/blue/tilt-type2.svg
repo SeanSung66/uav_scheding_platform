@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebebeb;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #1CC1FF;
+      }
+    </style>
+  </defs>
+  <g id="icon_倾斜摄影" transform="translate(-597 -217)">
+    <rect id="_64" data-name="64" class="cls-1" width="40" height="40" transform="translate(597 217)"/>
+    <g id="组_1262" data-name="组 1262" transform="translate(602 219.5)">
+      <path id="路径_230" data-name="路径 230" class="cls-2" d="M29.671,31.406l-13.75-15c-.006-.006-.012-.01-.018-.016a1.242,1.242,0,0,0-1.806,0c-.006.006-.012.01-.018.016l-13.75,15a1.25,1.25,0,0,0,.322,1.942L13.8,40.521a2.491,2.491,0,0,0,2.394,0l13.152-7.174a1.25,1.25,0,0,0,.322-1.942M13.75,20.464V37.644l-10.5-5.727Zm2.5,17.181V20.464l10.5,11.454Z" transform="translate(0 -6)"/>
+      <path id="路径_231" data-name="路径 231" class="cls-2" d="M17.848,4.2,16.064,7.85a.625.625,0,0,0,.841.833L25.03,4.621a.625.625,0,0,0-.036-1.134L16.869.049a.625.625,0,0,0-.793.873Z" transform="translate(-6 0)"/>
+    </g>
+  </g>
+</svg>

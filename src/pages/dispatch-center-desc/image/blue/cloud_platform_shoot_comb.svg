@@ -1,0 +1,43 @@
+<svg id="组_476" data-name="组 476" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .cls-1, .cls-6 {
+        fill: none;
+      }
+
+      .cls-1 {
+        stroke: #1CC1FF;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #1CC1FF;
+      }
+
+      .cls-3 {
+        fill: #ebebeb;
+        opacity: 0;
+      }
+
+      .cls-4 {
+        fill: #051d28;
+      }
+
+      .cls-5 {
+        stroke: none;
+      }
+    </style>
+  </defs>
+  <g id="椭圆_6" data-name="椭圆 6" class="cls-1">
+    <circle class="cls-5" cx="32" cy="32" r="32"/>
+    <circle class="cls-6" cx="32" cy="32" r="31"/>
+  </g>
+  <circle id="椭圆_14" data-name="椭圆 14" class="cls-2" cx="27" cy="27" r="27" transform="translate(5 5)"/>
+  <g id="icon_拍照" transform="translate(20 20)">
+    <rect id="_64" data-name="64" class="cls-3" width="24" height="24"/>
+    <g id="组_344" data-name="组 344" transform="translate(1.5 3.75)">
+      <path id="路径_471" data-name="路径 471" class="cls-4" d="M1820.615,50.144h-18a1.5,1.5,0,0,1-1.5-1.5V37.019a1.5,1.5,0,0,1,1.5-1.5h3.122l1.811-1.811a1.489,1.489,0,0,1,1.061-.439h5.846a1.492,1.492,0,0,1,1.047.426l1.871,1.824h3.243a1.5,1.5,0,0,1,1.5,1.5V48.644A1.5,1.5,0,0,1,1820.615,50.144Zm-18-13.125h0V48.644h18V37.019h-3.243a1.492,1.492,0,0,1-1.048-.426l-1.87-1.823h-5.846L1806.8,36.58a1.492,1.492,0,0,1-1.061.439Z" transform="translate(-1801.115 -33.269)"/>
+      <path id="路径_472" data-name="路径 472" class="cls-4" d="M1822.24,54.519a4.125,4.125,0,1,1,4.125-4.125A4.13,4.13,0,0,1,1822.24,54.519Zm0-6.75a2.625,2.625,0,1,0,2.625,2.625A2.628,2.628,0,0,0,1822.24,47.769Z" transform="translate(-1811.74 -41.394)"/>
+    </g>
+  </g>
+</svg>

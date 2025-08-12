@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 752 40" class="design-iconfont">
+  <defs>
+    <linearGradient id="qc5rszdh2a" x1=".5" x2=".5" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#01c7c8"/>
+      <stop offset=".495" stop-color="#099ba1"/>
+      <stop offset=".504" stop-color="#007a7a"/>
+      <stop offset="1" stop-color="#01605e"/>
+    </linearGradient>
+    <linearGradient id="ppwnt6fezb" x1="1" y1=".5" x2=".019" y2=".5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#11fff1" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#11fff1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nf414u8cec" y1=".634" x2="1" y2=".643" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#11fff1" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#11fff1" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="d4abextigd">
+      <path fill="none" d="M0 0H294V2H0z"/>
+    </clipPath>
+  </defs>
+  <path d="M0,6,6,0H204l8,8H746l6,6V40H0Z" fill="#051a28"/>
+  <path data-name="路径 1816" d="M0,6,6,0H204l32,32H442l8,8H0Z" opacity=".8" fill="url(#qc5rszdh2a)"/>
+  <path data-name="路径 1817" d="M3863,4614h533l6,6v18H3887Z" transform="translate(-3651 -4606)" fill="rgba(5,26,40,.6)"/>
+  <path d="M3863,4614h533l6,6v18H3887Z" transform="translate(-3651 -4606)" fill="url(#ppwnt6fezb)"/>
+  <path data-name="light" d="M0,6,6,0H204l32,32H752v8H0Z" style="mix-blend-mode:overlay;isolation:isolate" fill="url(#nf414u8cec)"/>
+  <path d="M9,10V9h1v1ZM0,10V9H1v1ZM8,9V8H7V7H8V8H9V9ZM1,9V8H2V9ZM2,8V7H3V8ZM6,7V6H7V7ZM3,7V6H4V7ZM5,6H4V5H5V4H6V6ZM4,5V4H5V5ZM6,4V3H7V4ZM3,4V3H4V4ZM7,3V2H8V3ZM2,3V2H1V1H0V0H1V1H2V2H3V3ZM8,2V1H9V2ZM9,1V0h1V1Z" transform="translate(726 15)" fill="#11fff1"/>
+  <g data-name="重复网格 93" transform="translate(452 35)" clip-path="url(#d4abextigd)">
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(0 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(5 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(10 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(15 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(20 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(25 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(30 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(35 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(40 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(45 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(50 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(55 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(60 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(65 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(70 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(75 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(80 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(85 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(90 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(95 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(100 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(105 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(110 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(115 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(120 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(125 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(130 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(135 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(140 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(145 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(150 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(155 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(160 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(165 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(170 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(175 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(180 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(185 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(190 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(195 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(200 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(205 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(210 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(215 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(220 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(225 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(230 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(235 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(240 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(245 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(250 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(255 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(260 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(265 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(270 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(275 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(280 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(285 1)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1332" d="M2-1H0V1H4Z" transform="translate(290 1)" fill="rgba(17,255,241,.4)"/>
+  </g>
+  <path d="M3652,4676v-34l6-6h198l8,8h534l6,6v26h-1v-25l-6-6H3863l-8-8H3659l-6,6v33Z" transform="translate(-3652 -4636)" fill="rgba(17,255,241,.2)"/>
+</svg>

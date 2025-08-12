@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" id="松开" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: rgba(17, 255, 241, 0.2);
+      }
+
+      .cls-1 {
+        stroke: rgba(17, 255, 241, 0.4);
+      }
+
+      .cls-2 {
+        opacity: 0;
+      }
+
+      .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        fill: rgba(17, 255, 241, 0.8);
+      }
+
+      .cls-5 {
+        stroke: none;
+      }
+    </style>
+  </defs>
+  <g id="矩形_18213" data-name="矩形 18213" class="cls-1">
+    <rect class="cls-5" width="20" height="20" rx="2"></rect>
+    <rect class="cls-3" x="0.5" y="0.5" width="19" height="19" rx="1.5"></rect>
+  </g>
+  <g id="组_7480" data-name="组 7480">
+    <path id="路径_1818" data-name="路径 1818" class="cls-2" d="M0,0H20V20H0Z"></path>
+    <g id="组_7481" data-name="组 7481" transform="translate(-0.451 -0.451)">
+      <path id="路径_1819" data-name="路径 1819" class="cls-3" d="M.5.5h16v16H.5Z" transform="translate(1.951 1.951)"></path>
+      <path id="固定_图钉" data-name="固定,图钉" class="cls-4" d="M251.465,7.739a.543.543,0,0,1-.417.192h0l-2.222-.018-1.222,5.3-.006.048-.006-.048-1.153-5.3-2.292.018h0a.538.538,0,0,1-.417-.192.6.6,0,0,1-.128-.407.837.837,0,0,1,.215-.527l.922-1.041a1.591,1.591,0,0,0,.4-.931l.3-2.732a.4.4,0,0,0-.116-.314l-.575-.575A.648.648,0,0,1,244.471.5a.7.7,0,0,1,.679-.5h0l2.433.007h.012L250.032,0h0a.705.705,0,0,1,.679.5.648.648,0,0,1-.265.709l-.577.575a.4.4,0,0,0-.116.314l.3,2.732a1.6,1.6,0,0,0,.4.931l.922,1.041a.845.845,0,0,1,.215.527.6.6,0,0,1-.127.407Z" transform="translate(-160.424 -168.842) rotate(45)"></path>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg id="icon_删除" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebebeb;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #11FFF1;
+      }
+    </style>
+  </defs>
+  <rect id="_64" data-name="64" class="cls-1" width="16" height="16"/>
+  <g id="组_9" data-name="组 9" transform="translate(1.75 1.5)">
+    <path id="路径_14" data-name="路径 14" class="cls-2" d="M487.5,415a.5.5,0,0,0-.5.5V419a.5.5,0,0,0,1,0v-3.5A.5.5,0,0,0,487.5,415Z" transform="translate(-482.5 -410)"/>
+    <path id="路径_15" data-name="路径 15" class="cls-2" d="M497.5,415a.5.5,0,0,0-.5.5V419a.5.5,0,0,0,1,0v-3.5A.5.5,0,0,0,497.5,415Z" transform="translate(-490 -410)"/>
+    <path id="路径_16" data-name="路径 16" class="cls-2" d="M481,396.75h-3.25V396a1,1,0,0,0-1-1h-3a1,1,0,0,0-1,1v.75H469.5a.5.5,0,0,0,0,1h.762l.226,9.275a.994.994,0,0,0,1,.975h7.524a.994.994,0,0,0,1-.975l.226-9.275H481a.5.5,0,0,0,0-1Zm-7.25-.75h3v.75h-3Zm5.262,11h-7.524l-.226-9.25h7.975Z" transform="translate(-469 -395)"/>
+  </g>
+</svg>

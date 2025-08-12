@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 376 40" class="design-iconfont">
+  <path d="M0 0H376V40H0V0Z" fill="url(#paint0_linear)" fill-opacity=".8"/>
+  <mask id="e9zbkcgr1a" maskUnits="userSpaceOnUse" x="0" y="0" width="376" height="40">
+    <path d="M0 0H376V40H0V0Z" fill="#C4C4C4"/>
+  </mask>
+  <g mask="url(#e9zbkcgr1a)" fill="#fff" fill-opacity=".1">
+    <path d="M-16 0H-6L14 20L-6 40H-16L4 20L-16 0Z"/>
+    <path d="M4 0H14L34 20L14 40H4L24 20L4 0Z"/>
+    <path d="M24 0H34L54 20L34 40H24L44 20L24 0Z"/>
+    <path d="M44 0H54L74 20L54 40H44L64 20L44 0Z"/>
+    <path d="M64 0H74L94 20L74 40H64L84 20L64 0Z"/>
+    <path d="M84 0H94L114 20L94 40H84L104 20L84 0Z"/>
+    <path d="M104 0H114L134 20L114 40H104L124 20L104 0Z"/>
+    <path d="M124 0H134L154 20L134 40H124L144 20L124 0Z"/>
+    <path d="M144 0H154L174 20L154 40H144L164 20L144 0Z"/>
+    <path d="M164 0H174L194 20L174 40H164L184 20L164 0Z"/>
+    <path d="M184 0H194L214 20L194 40H184L204 20L184 0Z"/>
+    <path d="M204 0H214L234 20L214 40H204L224 20L204 0Z"/>
+    <path d="M224 0H234L254 20L234 40H224L244 20L224 0Z"/>
+    <path d="M244 0H254L274 20L254 40H244L264 20L244 0Z"/>
+    <path d="M264 0H274L294 20L274 40H264L284 20L264 0Z"/>
+    <path d="M284 0H294L314 20L294 40H284L304 20L284 0Z"/>
+    <path d="M304 0H314L334 20L314 40H304L324 20L304 0Z"/>
+    <path d="M324 0H334L354 20L334 40H324L344 20L324 0Z"/>
+    <path d="M344 0H354L374 20L354 40H344L364 20L344 0Z"/>
+    <path d="M364 0H374L394 20L374 40H364L384 20L364 0Z"/>
+  </g>
+  <defs>
+    <linearGradient id="paint0_linear" x1="295.429" y1="17.5" x2="-.00000111" y2="17.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1CC1FF"/>
+      <stop offset="1" stop-color="#11FFF1"/>
+    </linearGradient>
+  </defs>
+</svg>

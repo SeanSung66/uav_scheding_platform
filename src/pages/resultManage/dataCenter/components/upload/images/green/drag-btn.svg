@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="32" viewBox="0 0 16 32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke: #707070;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #11FFF1;
+      }
+
+      .cls-3 {
+        stroke: none;
+      }
+
+      .cls-4 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <g id="组_732" data-name="组 732" transform="translate(-320 -214)">
+    <g id="矩形_308" data-name="矩形 308" class="cls-1" transform="translate(320 214)">
+      <rect class="cls-3" width="16" height="32"/>
+      <rect class="cls-4" x="0.5" y="0.5" width="15" height="31"/>
+    </g>
+    <g id="组_729" data-name="组 729" transform="translate(-2 4)">
+      <rect id="矩形_309" data-name="矩形 309" class="cls-2" width="3" height="3" rx="1" transform="translate(325 218)"/>
+      <rect id="矩形_312" data-name="矩形 312" class="cls-2" width="3" height="3" rx="1" transform="translate(325 225)"/>
+      <rect id="矩形_314" data-name="矩形 314" class="cls-2" width="3" height="3" rx="1" transform="translate(325 232)"/>
+      <rect id="矩形_310" data-name="矩形 310" class="cls-2" width="3" height="3" rx="1" transform="translate(332 218)"/>
+      <rect id="矩形_311" data-name="矩形 311" class="cls-2" width="3" height="3" rx="1" transform="translate(332 225)"/>
+      <rect id="矩形_313" data-name="矩形 313" class="cls-2" width="3" height="3" rx="1" transform="translate(332 232)"/>
+    </g>
+  </g>
+</svg>

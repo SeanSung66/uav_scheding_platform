@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebebeb;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #11FFF1;
+      }
+    </style>
+  </defs>
+  <g id="icon_搜索" transform="translate(-597 -217)">
+    <rect id="_64" data-name="64" class="cls-1" width="16" height="16" transform="translate(597 217)"/>
+    <path id="路径_17" data-name="路径 17" class="cls-2" d="M553.339,407.632l-2.272-2.09a5.753,5.753,0,1,0-.724.693l2.319,2.133a.5.5,0,1,0,.677-.736ZM542,401.75a4.75,4.75,0,1,1,4.75,4.75A4.755,4.755,0,0,1,542,401.75Z" transform="translate(57.75 -177.25)"/>
+  </g>
+</svg>

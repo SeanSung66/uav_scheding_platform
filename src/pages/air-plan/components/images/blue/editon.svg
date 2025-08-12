@@ -1,0 +1,31 @@
+<svg id="icon_编辑_16" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke: #707070;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #1CC1FF;
+      }
+
+      .cls-3 {
+        stroke: none;
+      }
+
+      .cls-4 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <g id="矩形_2" data-name="矩形 2" class="cls-1">
+    <rect class="cls-3" width="16" height="16"/>
+    <rect class="cls-4" x="0.5" y="0.5" width="15" height="15"/>
+  </g>
+  <g id="组_10" data-name="组 10" transform="translate(1.75 1.75)">
+    <path id="路径_46" data-name="路径 46" class="cls-2" d="M291,256.75a.5.5,0,0,0-.5.5v5.25H280V252h5.25a.5.5,0,0,0,0-1H280a1,1,0,0,0-1,1v10.5a1,1,0,0,0,1,1h10.5a1,1,0,0,0,1-1v-5.25A.5.5,0,0,0,291,256.75Z" transform="translate(-279 -251)"/>
+    <path id="路径_47" data-name="路径 47" class="cls-2" d="M301.147,258.6a.5.5,0,0,0,.707,0l5.75-5.75a.5.5,0,0,0-.707-.707l-5.75,5.75A.5.5,0,0,0,301.147,258.6Z" transform="translate(-295.5 -251.75)"/>
+  </g>
+</svg>

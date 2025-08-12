@@ -1,0 +1,102 @@
+@function pxToRem($px) {
+    @return $px / 100px * 1rem;
+}
+
+@function subtractBrowerTab($rem) {
+    @return $rem - 1.11rem;
+}
+
+@keyframes bounce-down {
+    25% {
+        opacity: 0.2;
+        transform: translateY(2px);
+    }
+    50% {
+        transform: translateY(0);
+    }
+    75% {
+        opacity: 1;
+        transform: translateY(-2px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce-up {
+    25% {
+        opacity: 0.2;
+        transform: translateY(-2px);
+    }
+    50% {
+        transform: translateY(0);
+    }
+    75% {
+        opacity: 1;
+        transform: translateY(2px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+// $imgUrl: "~@/pages/dispatch-center-desc/image/blue/sprite.png";
+$subtractNav: pxToRem(78px);
+$baseColor: #1CC1FF;
+$baseColorOpacityz1pct: rgba(28, 193, 255, 0.01);
+$baseColorOpacity1pct: rgba(28, 193, 255, 0.1);
+$baseColorOpacity2pct: rgba(28, 193, 255, 0.2);
+$baseBackgroundColor: #051d28;
+$baseMainBackgroundColor: #021827;
+$baseErrorColor: #ef2100;
+$baseSuccessColor: #3ac932;
+$baseFontSize: pxToRem(14px);
+
+@mixin baseIconStyle($width: 18px, $height: 18px) {
+    display: inline-block;
+    width: pxToRem($width);
+    height: pxToRem($height);
+}
+
+@mixin baseIconImage($x: 0, $y: 0) {
+    // background-image: url(#{$imgUrl});
+    // background-image: url(#{~@/pages/dispatch-center-desc/image/}#{$theme-name}#{/sprite.png});
+    @include bgUrl('/img/', '/sprite.png');
+    // @include bgUrlDefaultFront('../../image/', '/sprite.png');
+    background-repeat: no-repeat;
+    background-position: pxToRem($x) pxToRem($y);
+    background-size: 20.16rem 4rem;
+}
+
+@mixin baseTitle() {
+    font-size: pxToRem(18px);
+    font-weight: normal;
+    height: .4rem;
+    line-height: .4rem;
+    margin-bottom: .08rem;
+}
+
+@mixin baseInfoItem() {
+    display: flex;
+    align-items: center;
+    width: pxToRem(134px);
+    height: pxToRem(58px);
+}
+
+@mixin opearteIcon($posRight: 16px) {
+    content: " ";
+    position: absolute;
+    right: -pxToRem($posRight);
+    width: pxToRem($posRight);
+    height: pxToRem(6px);
+    background-color: $baseColorOpacity2pct;
+}
+
+%refreshIcon {
+    position: absolute;
+    top: pxToRem(12px);
+    right: pxToRem(16px);
+    @include baseIconStyle(16px, 16px);
+    @include baseIconImage(-896px, -32px);
+    cursor: pointer;
+}

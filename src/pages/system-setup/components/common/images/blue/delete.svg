@@ -1,0 +1,10 @@
+<svg id="close_m" xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 10 10">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ef2100;
+      }
+    </style>
+  </defs>
+  <path id="close_m-2" data-name="close_m" class="cls-1" d="M312,25V24h1v1Zm-9,0V24h1v1Zm8-1V23h-1V22h1v1h1v1Zm-7,0V23h1v1Zm1-1V22h1v1Zm4-1V21h1v1Zm-3,0V21h1v1Zm2-1h-1V20h1V19h1v2Zm-1-1V19h1v1Zm2-1V18h1v1Zm-3,0V18h1v1Zm4-1V17h1v1Zm-5,0V17h-1V16h-1V15h1v1h1v1h1v1Zm6-1V16h1v1Zm1-1V15h1v1Z" transform="translate(-303 -15)"/>
+</svg>

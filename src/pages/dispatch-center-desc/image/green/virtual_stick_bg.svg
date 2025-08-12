@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" fill="none">
+  <circle cx="120" cy="120" r="120" fill="#051D28" fill-opacity="0.6"></circle>
+  <circle cx="120" cy="120" r="119" stroke="#FFDD00" stroke-opacity="0.6" stroke-width="2"></circle>
+  <circle r="7" transform="matrix(1 0 0 -1 120 120)" stroke="#FFDD00" stroke-opacity="0.6" stroke-width="2"></circle>
+  <path d="M93 94L94 93L108 107L107 108L93 94Z" fill="#11fff1" fill-opacity="0.4"></path>
+  <path d="M147 94L146 93L132 107L133 108L147 94Z" fill="#11fff1" fill-opacity="0.4"></path>
+  <path d="M93 146L94 147L108 133L107 132L93 146Z" fill="#11fff1" fill-opacity="0.4"></path>
+  <path d="M147 146L146 147L132 133L133 132L147 146Z" fill="#11fff1" fill-opacity="0.4"></path>
+</svg>

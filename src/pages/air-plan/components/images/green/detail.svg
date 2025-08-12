@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="design-iconfont">
+  <g data-name="组 1" fill="#11fff1">
+    <path data-name="路径 1" d="M50.707,396.5,47.5,393.293a.993.993,0,0,0-.707-.293H41a1,1,0,0,0-1,1v12a1,1,0,0,0,1,1h9a1,1,0,0,0,1-1v-8.793A.993.993,0,0,0,50.707,396.5ZM47.5,394.707l1.793,1.793H47.5ZM41,406V394h5.5v3a.5.5,0,0,0,.5.5h3V406Z" transform="translate(-37.5 -392)"/>
+    <path data-name="路径 2" d="M55.5,419h-5a.5.5,0,0,0,0,1h5a.5.5,0,0,0,0-1Z" transform="translate(-45 -411.5)"/>
+    <path data-name="路径 3" d="M55.5,431h-5a.5.5,0,0,0,0,1h5a.5.5,0,0,0,0-1Z" transform="translate(-45 -420.5)"/>
+    <path data-name="路径 4" d="M50.5,408H52a.5.5,0,0,0,0-1H50.5a.5.5,0,0,0,0,1Z" transform="translate(-45 -402.5)"/>
+  </g>
+</svg>

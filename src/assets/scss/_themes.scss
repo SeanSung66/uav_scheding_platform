@@ -1,0 +1,45 @@
+
+//当HTML的data-theme为dark时，样式引用dark
+//data-theme为其他值时，就采用组件库的默认样式
+//这里我只定义了两套主题方案，想要再多只需在`$themes`里加就行了
+//注意一点是，每套配色方案里的key可以自定义但必须一致，不然就会混乱
+
+$themes: (
+  blue: (
+    mainColor: #1cc1ff,  // 主色
+    mainDeepColor: #17A0D4,
+    op0MainColor: rgba(28, 193, 255, 0),  // 0.1透明度
+    op1MainColor: rgba(28, 193, 255, 0.1),  // 0.1透明度
+    op2MainColor: rgba(28, 193, 255, 0.2),  // 0.2透明度
+    op3MainColor: rgba(28, 193, 255, 0.3),  // 0.3透明度
+    op4MainColor: rgba(28, 193, 255, 0.4),  // 0.4透明度
+    op5MainColor: rgba(28, 193, 255, 0.5),  // 0.5透明度
+    op6MainColor: rgba(28, 193, 255, 0.6),  // 0.6透明度
+    op7MainColor: rgba(28, 193, 255, 0.7),  // 0.7透明度
+    op8MainColor: rgba(28, 193, 255, 0.8),  // 0.8透明度
+    op9MainColor: rgba(28, 193, 255, 0.9),  // 0.9透明度
+    op05MainColor: rgba(28, 193, 255, 0.05),  // 0.05透明度
+    op04MainColor: rgba(28, 193, 255, 0.04),  // 0.04透明度
+    op01MainColor: rgba(28, 193, 255, 0.01),  // 0.01透明度
+    op8BgColor: rgba(5, 29, 40, 0.8),  // 首页天气弹框背景
+    
+  ),
+  green: (
+    mainColor: #11FFF1,  // 主色
+    mainDeepColor: #0FD2C9,
+    op0MainColor: rgba(17, 255, 241, 0),  // 0.1透明度
+    op1MainColor: rgba(17, 255, 241, 0.1),  // 0.1透明度
+    op2MainColor: rgba(17, 255, 241, 0.2),  // 0.2透明度
+    op3MainColor: rgba(17, 255, 241, 0.3),  // 0.3透明度
+    op4MainColor: rgba(17, 255, 241, 0.4),  // 0.4透明度
+    op5MainColor: rgba(17, 255, 241, 0.5),  // 0.5透明度
+    op6MainColor: rgba(17, 255, 241, 0.6),  // 0.6透明度
+    op7MainColor: rgba(17, 255, 241, 0.7),  // 0.7透明度
+    op8MainColor: rgba(17, 255, 241, 0.8),  // 0.8透明度
+    op9MainColor: rgba(17, 255, 241, 0.9),  // 0.9透明度
+    op05MainColor: rgba(17, 255, 241, 0.05),  // 0.05透明度
+    op04MainColor: rgba(17, 255, 241, 0.04),  // 0.04透明度
+    op01MainColor: rgba(17, 255, 241, 0.01),  // 0.01透明度
+    op8BgColor: rgba(5, 29, 40, 0.8),  // 0.01透明度
+  ),
+);

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #11FFF1;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #051a28;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <g id="选择按钮_未选中" transform="translate(-373 -190)">
+    <circle id="椭圆_250" data-name="椭圆 250" class="cls-1" cx="10" cy="10" r="10" transform="translate(373 190)"></circle>
+    <path id="路径_1831" data-name="路径 1831" class="cls-2" d="M-11186-478l3.316,3.5,5.684-6" transform="translate(11564.5 678)"></path>
+  </g>
+</svg>

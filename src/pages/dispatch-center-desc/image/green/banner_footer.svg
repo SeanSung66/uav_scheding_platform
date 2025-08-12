@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="11" height="62" viewBox="0 0 11 62" fill="none">
+  <path d="M0 0V31H11V9L2 0H0Z" fill="#051D28" fill-opacity="0.8"></path>
+  <path d="M11 9V31H10V11L0 1V0H2L11 9Z" fill="#11fff1" fill-opacity="0.6"></path>
+  <path d="M0 62V31H11V53L2 62H0Z" fill="#051D28" fill-opacity="0.8"></path>
+  <path d="M11 53V31H10V51L0 61V62H2L11 53Z" fill="#11fff1" fill-opacity="0.6"></path>
+</svg>

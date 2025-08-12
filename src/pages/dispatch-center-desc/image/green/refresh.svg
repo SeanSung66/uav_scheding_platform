@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #11FFF1;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-miterlimit: 10;
+        stroke-width: 1.4px;
+      }
+    </style>
+  </defs>
+  <g id="组_375" data-name="组 375" transform="translate(-1794 -1028)">
+    <rect id="矩形_123" data-name="矩形 123" class="cls-1" width="16" height="16" transform="translate(1794 1028)"/>
+    <path id="路径_86" data-name="路径 86" class="cls-2" d="M157.687,224.214a6.157,6.157,0,1,1-.324-4.79l.539-2.769" transform="translate(1650.312 813.965)"/>
+  </g>
+</svg>

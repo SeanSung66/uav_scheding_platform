@@ -1,0 +1,21 @@
+<svg id="icon_导入" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebebeb;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #1CC1FF;
+      }
+    </style>
+  </defs>
+  <rect id="_64" data-name="64" class="cls-1" width="16" height="16"/>
+  <g id="组_12" data-name="组 12" transform="translate(2.5 1)">
+    <path id="路径_21" data-name="路径 21" class="cls-2" d="M770.707,396.5l-3.207-3.207a.993.993,0,0,0-.707-.293H761a1,1,0,0,0-1,1v11.5a1,1,0,0,0,1,1h2a.5.5,0,0,0,0-1h-2V394h5.5v3a.5.5,0,0,0,.5.5h3v4.75a.5.5,0,0,0,1,0v-5.043A.993.993,0,0,0,770.707,396.5Zm-3.207-1.793,1.793,1.793H767.5Z" transform="translate(-760 -393)"/>
+    <path id="路径_22" data-name="路径 22" class="cls-2" d="M784.75,432.75h-3.919l1-.874a.5.5,0,0,0-.658-.753l-2,1.75a.5.5,0,0,0,0,.753l2,1.75a.5.5,0,0,0,.658-.753l-1-.874h3.919a.5.5,0,0,0,0-1Z" transform="translate(-774.25 -421.5)"/>
+    <path id="路径_23" data-name="路径 23" class="cls-2" d="M770.5,420h5a.5.5,0,0,0,0-1h-5a.5.5,0,0,0,0,1Z" transform="translate(-767.5 -412.5)"/>
+    <path id="路径_24" data-name="路径 24" class="cls-2" d="M770.5,408H772a.5.5,0,0,0,0-1h-1.5a.5.5,0,0,0,0,1Z" transform="translate(-767.5 -403.5)"/>
+  </g>
+</svg>

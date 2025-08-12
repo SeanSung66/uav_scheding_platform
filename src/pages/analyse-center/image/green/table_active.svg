@@ -1,0 +1,42 @@
+<svg id="icon_列表" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebebeb;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #11FFF1;
+      }
+    </style>
+  </defs>
+  <rect id="_64" data-name="64" class="cls-1" width="16" height="16"/>
+  <g id="组_352" data-name="组 352" transform="translate(1.75 1.75)">
+    <g id="组_345" data-name="组 345">
+      <path id="路径_474" data-name="路径 474" class="cls-2" d="M437.5,1140.5H427a1,1,0,0,1-1-1V1129a1,1,0,0,1,1-1h10.5a1,1,0,0,1,1,1v10.5A1,1,0,0,1,437.5,1140.5ZM427,1129v10.5h10.5V1129Z" transform="translate(-426 -1128)"/>
+    </g>
+    <g id="菜单" transform="translate(5 3)">
+      <g id="组_346" data-name="组 346" transform="translate(0 2.75)">
+        <path id="路径_475" data-name="路径 475" class="cls-2" d="M450.5,1152h-4a.5.5,0,0,1,0-1h4a.5.5,0,0,1,0,1Z" transform="translate(-446 -1151)"/>
+      </g>
+      <g id="组_347" data-name="组 347">
+        <path id="路径_476" data-name="路径 476" class="cls-2" d="M450.5,1141h-4a.5.5,0,0,1,0-1h4a.5.5,0,0,1,0,1Z" transform="translate(-446 -1140)"/>
+      </g>
+      <g id="组_348" data-name="组 348" transform="translate(0 5.5)">
+        <path id="路径_477" data-name="路径 477" class="cls-2" d="M450.5,1163h-4a.5.5,0,0,1,0-1h4a.5.5,0,0,1,0,1Z" transform="translate(-446 -1162)"/>
+      </g>
+    </g>
+    <g id="菜单-2" data-name="菜单" transform="translate(2.5 3)">
+      <g id="组_349" data-name="组 349" transform="translate(0 2.75)">
+        <path id="路径_478" data-name="路径 478" class="cls-2" d="M436.75,1152h-.25a.5.5,0,0,1,0-1h.25a.5.5,0,0,1,0,1Z" transform="translate(-436 -1151)"/>
+      </g>
+      <g id="组_350" data-name="组 350">
+        <path id="路径_479" data-name="路径 479" class="cls-2" d="M436.75,1141h-.25a.5.5,0,0,1,0-1h.25a.5.5,0,0,1,0,1Z" transform="translate(-436 -1140)"/>
+      </g>
+      <g id="组_351" data-name="组 351" transform="translate(0 5.5)">
+        <path id="路径_480" data-name="路径 480" class="cls-2" d="M436.75,1163h-.25a.5.5,0,0,1,0-1h.25a.5.5,0,0,1,0,1Z" transform="translate(-436 -1162)"/>
+      </g>
+    </g>
+  </g>
+</svg>

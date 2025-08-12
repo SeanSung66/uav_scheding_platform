@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: rgba(0,0,0,0.6);
+      }
+
+      .cls-2 {
+        fill: #fff;
+        stroke: #707070;
+        opacity: 0;
+      }
+
+      .cls-3 {
+        fill: #1CC1FF;
+      }
+
+      .cls-4 {
+        stroke: none;
+      }
+
+      .cls-5 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <g id="删除" transform="translate(-1711 -81)">
+    <circle id="椭圆_43" data-name="椭圆 43" class="cls-1" cx="16" cy="16" r="16" transform="translate(1711 81)"/>
+    <g id="icon_清除_16" transform="translate(1719 89)">
+      <g id="矩形_2" data-name="矩形 2" class="cls-2">
+        <rect class="cls-4" width="16" height="16"/>
+        <rect class="cls-5" x="0.5" y="0.5" width="15" height="15"/>
+      </g>
+      <path id="路径_48" data-name="路径 48" class="cls-3" d="M353.079,249.122a1,1,0,0,0-1.414,0l-7.543,7.543a1,1,0,0,0,0,1.414l3.854,3.854a1.489,1.489,0,0,0,1.06.439h7.836a.5.5,0,0,0,0-1H351.83l6.043-6.043a1,1,0,0,0,0-1.414Zm-2.957,12.25h-1.086a.5.5,0,0,1-.353-.146l-3.854-3.854,1.783-1.783,4.793,4.793-.99.99Zm1.99-1.7-4.793-4.793,5.053-5.053,4.793,4.793Z" transform="translate(-343.08 -247.58)"/>
+    </g>
+  </g>
+</svg>

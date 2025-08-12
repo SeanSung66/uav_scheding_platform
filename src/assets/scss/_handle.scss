@@ -1,0 +1,205 @@
+@import "./_themes.scss";
+
+//遍历主题map
+@mixin themeify {
+  @each $theme-name, $theme-map in $themes {
+    //!global 把局部变量强升为全局变量
+    $theme-map: $theme-map !global;
+    $theme-name: $theme-name !global;
+    //判断html的data-theme的属性值  #{}是sass的插值表达式
+    //& sass嵌套里的父容器标识   @content是混合器插槽，像vue的slot
+    [data-theme="#{$theme-name}"] & {
+      @content;
+    }
+  }
+}
+
+//声明一个根据Key获取颜色的function
+@function themed($key) {
+  @return map-get($theme-map, $key);
+}
+
+// 获取颜色
+@mixin setColor($name, $color, $important: null) {
+  @include themeify {
+    @if ($important) {
+      #{$name}: themed($color) !important;
+    } @else {
+      #{$name}: themed($color);
+    }
+  }
+}
+
+//获取背景颜色
+@mixin backgroundColor($color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      background-color: themed($color) !important;
+    } @else{ 
+      background-color: themed($color);
+    }
+  }
+}
+
+//获取背景颜色（渐变）
+@mixin backgroundLinearColor($angle, $color1st, $stPos, $color2nd, $ndPos, $important:null) {
+  @include themeify {
+    background: linear-gradient(
+      $angle,
+      themed($color1st) $stPos,
+      themed($color2nd) $ndPos
+    );
+  }
+}
+
+//获取字体颜色
+@mixin fontColor($color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      color: themed($color) !important;
+    } @else{
+      color: themed($color);
+    }
+  }
+}
+
+//获取边框颜色(4边)
+@mixin borderColor($color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border-color: themed($color) !important;
+    } @else{
+      border-color: themed($color);
+    }
+  }
+}
+
+//获取实线边框(4边)
+@mixin borderSolid($borderWidth, $color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border: $borderWidth solid themed($color) !important;
+    } @else{
+      border: $borderWidth solid themed($color);
+    }
+  }
+}
+
+//获取实线边框（上边）
+@mixin borderSolidTop($borderWidth, $color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border-top: $borderWidth solid themed($color) !important;
+    } @else{
+      border-top: $borderWidth solid themed($color);
+    }
+  }
+}
+
+//获取实线边框（右边）
+@mixin borderSolidRight($borderWidth, $color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border-right: $borderWidth solid themed($color) !important;
+    } @else{
+      border-right: $borderWidth solid themed($color);
+    }
+  }
+}
+
+//获取实线边框（下边）
+@mixin borderSolidBottom($borderWidth, $color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border-bottom: $borderWidth solid themed($color) !important;
+    } @else{
+      border-bottom: $borderWidth solid themed($color);
+    }
+  }
+}
+
+//获取实线边框（左边）
+@mixin borderSolidLeft($borderWidth, $color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border-left: $borderWidth solid themed($color) !important;
+    } @else{
+      border-left: $borderWidth solid themed($color);
+    }
+  }
+}
+
+//获取虚线边框(4边)
+@mixin borderDashed($borderWidth, $color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border: $borderWidth dashed themed($color) !important;
+    } @else{
+      border: $borderWidth dashed themed($color);
+    }
+  }
+}
+
+//获取阴影
+@mixin boxShadow($hShadow, $vShadow, $blur, $spread, $color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      box-shadow: $hShadow $vShadow $blur $spread themed($color) !important;
+    } @else{
+      box-shadow: $hShadow $vShadow $blur $spread themed($color);
+    }
+  }
+}
+
+//获取填充颜色
+@mixin fillColor($color, $important:null) {
+  @include themeify {
+    @if ($important) {
+      fill: themed($color) !important;
+    } @else{
+      fill: themed($color);
+    }
+  }
+}
+
+//获取图片路径
+/**
+eg: url("../images/blue/aaa.png")
+$pathFont：拼接前的路径 => ".../images/"
+$pathBack：拼接后面的路径 => "aaa.png"
+*/
+@mixin bgUrl($pathFont, $pathBack, $important:null) {
+  @include themeify {
+    @if ($important) {
+      background-image: url(#{$pathFont}#{$theme-name}#{$pathBack}) !important;
+    } @else{
+      background-image: url(#{$pathFont}#{$theme-name}#{$pathBack});
+    }
+  }
+}
+
+//获取点九图路径
+/**
+eg: url("../images/blue/aaa.png")
+$pathFont：拼接前的路径 => ".../images/"
+$pathBack：拼接后面的路径 => "aaa.png"
+*/
+@mixin bgISUrl($pathFont, $pathBack, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border-image-source: url(#{$pathFont}#{$theme-name}#{$pathBack}) !important;
+    } @else{
+      border-image-source: url(#{$pathFont}#{$theme-name}#{$pathBack});
+    }
+  }
+}
+
+@mixin borderImage($pathFont, $pathBack, $important:null) {
+  @include themeify {
+    @if ($important) {
+      border-image: url(#{$pathFont}#{$theme-name}#{$pathBack}) !important;
+    } @else {
+      border-image: url(#{$pathFont}#{$theme-name}#{$pathBack});
+    }
+  }
+}

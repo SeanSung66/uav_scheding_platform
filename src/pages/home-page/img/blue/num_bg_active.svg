@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="18" viewBox="0 0 32 18">
+  <defs>
+    <style>
+      .cls-1, .cls-5 {
+        fill: none;
+      }
+
+      .cls-1 {
+        stroke: rgba(17,255,241,0.6);
+      }
+
+      .cls-2 {
+        fill: rgba(17,255,241,0.2);
+      }
+
+      .cls-3 {
+        fill: #1cc1ff;
+      }
+
+      .cls-4 {
+        stroke: none;
+      }
+    </style>
+  </defs>
+  <g id="选中" transform="translate(-798 -95)">
+    <g id="矩形_17762" data-name="矩形 17762" class="cls-1" transform="translate(798 95)">
+      <rect class="cls-4" width="32" height="18" rx="2"></rect>
+      <rect class="cls-5" x="0.5" y="0.5" width="31" height="17" rx="1.5"></rect>
+    </g>
+    <rect id="矩形_18009" data-name="矩形 18009" class="cls-2" width="32" height="18" rx="2" transform="translate(798 95)"></rect>
+    <path id="路径_1269" data-name="路径 1269" class="cls-3" d="M0,0H3L0,3Z" transform="translate(801 98)"></path>
+    <path id="路径_1270" data-name="路径 1270" class="cls-3" d="M0,0H3L0,3Z" transform="translate(827 110) rotate(180)"></path>
+  </g>
+</svg>

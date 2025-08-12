@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #fff;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        stroke: #707070;
+      }
+
+      .cls-3 {
+        fill: #11FFF1;
+      }
+
+      .cls-4 {
+        stroke: none;
+      }
+
+      .cls-5 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <g id="倾斜" transform="translate(-248 -96)">
+    <rect id="矩形_201" data-name="矩形 201" class="cls-1" width="40" height="40" transform="translate(248 96)"/>
+    <g id="倾斜-2" data-name="倾斜" transform="translate(-584.845 17.654)">
+      <g id="矩形_306" data-name="矩形 306" class="cls-2" transform="translate(839.845 85.346)">
+        <rect class="cls-4" width="26" height="26"/>
+        <rect class="cls-5" x="0.5" y="0.5" width="25" height="25"/>
+      </g>
+      <g id="组_799" data-name="组 799" transform="translate(842.768 86.656)">
+        <path id="路径_167" data-name="路径 167" class="cls-3" d="M838.695,100a.6.6,0,0,0,.668.1l6.853-3.225a.6.6,0,0,0,0-1.094l-6.853-3.225a.6.6,0,0,0-.824.759l1.13,3.012-1.13,3.012A.6.6,0,0,0,838.695,100Zm1.5-1.625.687-1.832a.6.6,0,0,0,.039-.212h3.619Z" transform="translate(-832.252 -92.501)"/>
+        <path id="路径_168" data-name="路径 168" class="cls-3" d="M842.962,122.187,833.691,111.3a.833.833,0,0,0-1.227,0l-9.271,10.884a.806.806,0,0,0,.32,1.273l9.271,3.628a.8.8,0,0,0,.588,0l9.271-3.628a.806.806,0,0,0,.32-1.273Zm-17.3-.408,6.613-7.763v11.141l-6.806-2.663.41-.16Zm8.225-7.763,6.612,7.762-.217.555.41.16-6.806,2.663Z" transform="translate(-823 -103.563)"/>
+        <rect id="矩形_297" data-name="矩形 297" class="cls-3" width="0.806" height="0.831" transform="translate(15.732 18.165) rotate(-68.627)"/>
+        <rect id="矩形_298" data-name="矩形 298" class="cls-3" width="0.831" height="0.806" transform="matrix(0.931, -0.364, 0.364, 0.931, 6.45, 16.506)"/>
+        <rect id="矩形_299" data-name="矩形 299" class="cls-3" width="0.831" height="0.806" transform="matrix(0.931, -0.364, 0.364, 0.931, 7.997, 15.9)"/>
+        <rect id="矩形_300" data-name="矩形 300" class="cls-3" width="0.831" height="0.806" transform="matrix(0.931, -0.364, 0.364, 0.931, 4.903, 17.111)"/>
+        <rect id="矩形_301" data-name="矩形 301" class="cls-3" width="0.806" height="0.831" transform="translate(12.638 16.954) rotate(-68.64)"/>
+        <rect id="矩形_302" data-name="矩形 302" class="cls-3" width="0.831" height="0.806" transform="matrix(0.931, -0.364, 0.364, 0.931, 3.355, 17.717)"/>
+        <rect id="矩形_303" data-name="矩形 303" class="cls-3" width="0.806" height="0.831" transform="translate(14.185 17.559) rotate(-68.632)"/>
+        <rect id="矩形_304" data-name="矩形 304" class="cls-3" width="0.806" height="0.831" transform="translate(11.091 16.348) rotate(-68.627)"/>
+      </g>
+    </g>
+  </g>
+</svg>

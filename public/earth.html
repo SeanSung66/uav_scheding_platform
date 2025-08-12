@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <!-- <meta http-equiv="X-UA-Compatible" content="IE=edge"> -->
+    <!-- <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="icon" href="<%= BASE_URL %>favicon.ico"> -->
+    <link rel="stylesheet" href="scripts/Widgets/widgets.css">
+    <!-- <title><%= htmlWebpackPlugin.options.title %></title> -->
+    <!-- <title>无人机调度平台</title> -->
+  </head>
+  <body>
+    <div class="earthcon">
+      <div id="earth"></div>
+    </div>
+    <!-- built files will be auto injected -->
+  </body>
+  <script src="scripts/Cesium.js"></script>
+  <script>
+    let Cesium = window.Cesium;
+    Cesium.Ion.defaultAccessToken = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIyMzZiYjczOS0wZTEwLTQ2NjUtYWUwZS0xYTY3NTZiNzdlYWIiLCJpZCI6MzQzMDYsImlhdCI6MTYwMDE0MTU2Mn0.wsGeEZTK4Ois0WN_XyLvislgSJCquZwmTm7wMHRbbQg'
+    let viewer = new Cesium.Viewer("earth", {
+      fullscreenButton: false,
+      geocoder: false,
+      homeButton: false,
+      infoBox: false, //矢量点选的信息栏
+      sceneModePicker: false,
+      // sceneMode: true,
+      // scene3DOnly:true,
+      // sceneMode: SceneMode.SCENE3D,
+      selectionIndicator: false,
+      timeline: false,
+      shouldAnimate : false,
+      navigationHelpButton: false,
+      baseLayerPicker: false,
+      // imageryProvider: new Cesium.UrlTemplateImageryProvider({
+      //     url: "http://mt{s}.google.cn/maps/vt/lyrs=s&v=w2.114&x={x}&y={y}&z={z}&s=Galil",
+      //     // url: "http://webrd02.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}",
+      //     // url: "https://api.mapbox.com/v4/mapbox.streets-basic/{z}/{x}/{y}.png?access_token=pk.eyJ1IjoiZWx2aXNsY29kZSIsImEiOiJjamZya3RvdmUyMmF0MzNtZGp5ejlqMTN4In0.p3fWkV591iMyammqDjYaMQ",
+      //     // deepcolor
+      //     // url: "https://map.geoq.cn/ArcGIS/rest/services/ChinaOnlineStreetPurplishBlue/MapServer/tile/{z}/{y}/{x}",
+          
+      //     subdomains: "0123",
+      //     credit : '© Analytical Graphics, Inc.',
+      //     hasAlphaChannel: false,
+      // })
+    });
+    document.getElementsByClassName("cesium-viewer-bottom")[0].style.display = "none";
+    document.getElementsByClassName("cesium-viewer-animationContainer")[0].style.display = "none";
+    viewer.scene.screenSpaceCameraController.minimumZoomDistance = 10;//相机的高度的最小值
+    viewer.scene.globe.baseColor = Cesium.Color.BLACK;
+    
+    viewer.scene.screenSpaceCameraController.maximumZoomDistance = 20000000; //相机高度的最大值';
+   
+    viewer.scene.screenSpaceCameraController.tiltEventTypes = [Cesium.CameraEventType.PINCH, Cesium.CameraEventType.RIGHT_DRAG, Cesium.CameraEventType.MIDDLE_DRAG];
+    viewer.scene.screenSpaceCameraController.zoomEventTypes  = [Cesium.CameraEventType.PINCH, Cesium.CameraEventType.WHEEL];
+    viewer.scene.mode = Cesium.SceneMode.SCENE2D;//默认为2D模式
+    // viewer.sceneModePicker.viewModel.duration = 0.0;//关闭二三维切换动画效果
+
+    window.viewer = viewer;
+    //监听用户的输入
+    let canvas = viewer.canvas;
+    let handler = new Cesium.ScreenSpaceEventHandler(canvas);
+    handler.setInputAction((movement) => {
+      let pick = viewer.scene.pick(movement.endPosition);
+      if (Cesium.defined(pick)) {
+          if(!window.pointer) {
+              // console.log("mouse in");
+              document.getElementById("earth").style.cursor = "pointer";
+              window.pointer = true;
+          }
+      } else {
+          if(window.pointer) {
+              document.getElementById("earth").style.cursor = "default";
+              window.pointer = false;
+          }
+      }
+    }, Cesium.ScreenSpaceEventType.MOUSE_MOVE);
+
+    function recalc() {
+			let docEl = document.documentElement;
+			let clientWidth = docEl.clientWidth;
+			if (!clientWidth) return;
+
+			let fontSize = 100 * (clientWidth / 1920);
+			// if (fontSize < 75) fontSize = 75;
+			docEl.style.fontSize = fontSize + "px";
+    }
+    // if(document.addEventListener) {
+		// 	window.addEventListener("resize", recalc, false);
+    // }
+    
+  </script>
+  <style lang="scss">
+    * {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+    }
+    .earthcon {
+      width: 100%;
+      /* height: 100%; */
+    }
+    #earth {
+      width: 100%;
+      /* height: 100%; */
+    }
+    /* .span.cesium-sceneModePicker-wrapper {
+      top: 3rem!important;
+    } */
+    /* .cesium-viewer-toolbar {
+      height: 100%;
+      padding-top: 0.64rem;
+    } */
+    /* .cesium-viewer-fullscreenContainer {
+      top: 0.35rem;
+      right: 3rem;
+    }
+    .cesium-sceneModePicker-wrapper {
+      margin-top: 0.64rem!important;
+    } */
+  </style>
+</html>

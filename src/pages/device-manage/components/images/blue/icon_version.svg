@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" class="design-iconfont">
+  <g data-name="图层 2">
+    <g data-name="图层 1" fill="#1CC1FF">
+      <path data-name="路径 117" d="M8.75,0A8.75,8.75,0,1,0,17.5,8.75,8.75,8.75,0,0,0,8.75,0Zm0,16.25a7.5,7.5,0,1,1,7.5-7.5,7.5,7.5,0,0,1-7.5,7.5Z" transform="translate(1.25 1.25)"/>
+      <path data-name="路径 118" d="M26.625,18.25a.625.625,0,0,0,.625-.625v-5a.625.625,0,0,0-1.25,0v5A.625.625,0,0,0,26.625,18.25Z" transform="translate(-16.625 -7)"/>
+      <path data-name="椭圆 10" transform="translate(9.063 12.5)" d="M0.938 0A0.938 0.938 0 1 0 0.938 1.876A0.938 0.938 0 1 0 0.938 0Z"/>
+    </g>
+  </g>
+</svg>

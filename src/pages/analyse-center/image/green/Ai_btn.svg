@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 40" class="design-iconfont">
+  <defs>
+    <clipPath id="uw8n9q0ota">
+      <path data-name="路径 1572" d="M-32,4H132l6,6V30l-6,6H-32l-6-6V10Z" transform="translate(94)" fill="#022a2c"/>
+    </clipPath>
+    <clipPath id="gf34g4t8gb">
+      <path fill="none" d="M0 0H176V32H0z"/>
+    </clipPath>
+    <linearGradient id="a0zq95pdrc" x1="1" y1=".484" x2="0" y2=".483" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#11fff1" stop-opacity="0"/>
+      <stop offset="1" stop-color="#11fff1" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <g data-name="路径 1573" fill="rgba(17,255,241,.1)">
+    <path d="M-4542-2237l-3-3h-52l-3-3v-28l3-3h52l3-3h166l3,3h52l3,3v28l-3,3h-52l-3,3Z" transform="translate(4603 2277)"/>
+    <path d="M -4376.4140625 -2238 L -4373.70703125 -2240.70703125 L -4373.4140625 -2241 L -4373 -2241 L -4321.4140625 -2241 L -4319 -2243.414306640625 L -4319 -2270.585693359375 L -4321.4140625 -2273 L -4373 -2273 L -4373.4140625 -2273 L -4373.70703125 -2273.29296875 L -4376.4140625 -2276 L -4541.5859375 -2276 L -4544.29296875 -2273.29296875 L -4544.5859375 -2273 L -4545 -2273 L -4596.5859375 -2273 L -4599 -2270.585693359375 L -4599 -2243.414306640625 L -4596.5859375 -2241 L -4545 -2241 L -4544.5859375 -2241 L -4544.29296875 -2240.70703125 L -4541.5859375 -2238 L -4376.4140625 -2238 M -4376 -2237 L -4542 -2237 L -4545 -2240 L -4597 -2240 L -4600 -2243 L -4600 -2271 L -4597 -2274 L -4545 -2274 L -4542 -2277 L -4376 -2277 L -4373 -2274 L -4321 -2274 L -4318 -2271 L -4318 -2243 L -4321 -2240 L -4373 -2240 L -4376 -2237 Z" fill="rgba(17,255,241,.4)" transform="translate(4603 2277)"/>
+  </g>
+  <g fill="#11fff1">
+    <path data-name="路径 1563" d="M4659,2277l-4,4h-21l-3-3h-25l-4,4v3l4,4v8h-5v-15l5-5Z" transform="translate(-4601 -2277)"/>
+    <path data-name="路径 1569" d="M4659,2297l-4-4h-21l-3,3h-25l-4-4v-3l4-4v-8h-5v15l5,5Z" transform="translate(-4601 -2257)"/>
+  </g>
+  <g fill="#11fff1">
+    <path data-name="路径 1563" d="M4659,2277l-4,4h-21l-3-3h-25l-4,4v3l4,4v8h-5v-15l5-5Z" transform="rotate(180 2444.5 1158.5)"/>
+    <path data-name="路径 1569" d="M4659,2297l-4-4h-21l-3,3h-25l-4-4v-3l4-4v-8h-5v15l5,5Z" transform="rotate(180 2444.5 1148.5)"/>
+  </g>
+  <g data-name="路径 1570" fill="rgba(17,255,241,.1)">
+    <path d="M-31,4H133l6,6V30l-6,6H-31l-6-6V10Z" transform="translate(93)"/>
+    <path d="M -30.58576965332031 5 L -36 10.41422653198242 L -36 29.58577346801758 L -30.58576965332031 35 L 132.5857696533203 35 L 138 29.58577346801758 L 138 10.41422653198242 L 132.5857696533203 5 L -30.58576965332031 5 M -31 4 L 133 4 L 139 10 L 139 30 L 133 36 L -31 36 L -37 30 L -37 10 L -31 4 Z" fill="rgba(17,255,241,.6)" transform="translate(93)"/>
+  </g>
+  <g data-name="蒙版组 26" clip-path="url(#uw8n9q0ota)">
+    <g data-name="重复网格 100" transform="translate(56 4)" clip-path="url(#gf34g4t8gb)">
+      <path data-name="矩形 17910" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 2)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 4)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 6)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 8)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 10)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 12)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 14)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 16)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 18)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 20)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 22)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 24)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 26)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 28)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+      <path data-name="矩形 17910" transform="translate(0 30)" fill="rgba(17,255,241,.4)" d="M0 0H176V1H0z"/>
+    </g>
+  </g>
+  <path data-name="路径 1590" d="M58,3H6L3,6V34l3,3H58Z" transform="rotate(180 144 20)" fill="url(#a0zq95pdrc)"/>
+  <path data-name="路径 1591" d="M58,3H6L3,6V34l3,3H58Z" fill="url(#a0zq95pdrc)"/>
+  <g data-name="组 6260">
+    <path data-name="路径 1574" d="M4605,2291h8l3-3h7l7,7h6l10-10h11l-1,1h-10l-10,10h-6l-7-7h-7l-3,3h-8Z" transform="translate(-4600 -2277)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1575" d="M4604,2290h9l3-3h8l3,3h11l1-1h-12l-3-3h-8l-3,3h-9Z" transform="translate(-4600 -2279)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1576" d="M4605,2294h10l3-3h3l9,9h16l2-2h6v1h-6l-2,2h-16l-9-9h-3l-3,3h-10Z" transform="translate(-4600 -2277)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1577" d="M4641,2293l-1,1h6l3-3h5v-1h-5l-3,3Z" transform="translate(-4600 -2277)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1578" d="M4605,2299h8l3,3h8l2-2h-1l-1,1h-7l-3-3h-9Z" transform="translate(-4600 -2277)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1579" d="M4605,2304.042h9l4,4h3l2-2h12l1-1h9l2,2h9l-1-1h-8l-2-2h-9l-1,1h-12l-2,2h-3l-4-4h-9Z" transform="translate(-4600 -2278.042)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1580" d="M4604,2307h10l4,4h-1l-3-3h-10Z" transform="translate(-4600 -2277)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1581" d="M4618,2309l1,1h13l1-1h8l2,2h9l-1-1h-8l-2-2h-8l-1,1Z" transform="translate(-4598 -2277)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="矩形 17912" transform="translate(37 10)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17924" transform="translate(4 10)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17913" transform="translate(40 16)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17914" transform="translate(53 13)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17915" transform="translate(55 8)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17916" transform="translate(19 11)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17917" transform="translate(5 17)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17918" transform="translate(52 21)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17919" transform="translate(54 28)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17920" transform="translate(26 27)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="路径 1583" d="M0,0H1L0,1H-1Z" transform="translate(25 23)" fill="#11fff1"/>
+    <path data-name="矩形 17921" transform="translate(4 30)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17922" transform="translate(20 32)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17923" transform="translate(52 33)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="路径 1582" d="M0,0H1L2,1H1Z" transform="translate(16 33)" fill="#11fff1"/>
+  </g>
+  <g data-name="组 6261">
+    <path data-name="路径 1574" d="M4604,2290h9l3,3h7l7-7h6l10,10h11l-1-1h-10l-10-10h-6l-7,7h-7l-3-3h-9Z" transform="translate(-4372 -2263)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1575" d="M4604,2286h9l3,3h8l3-3h11l1,1h-12l-3,3h-8l-3-3h-9Z" transform="translate(-4372 -2256)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1576" d="M4605,2298h10l3,3h3l9-9h16l2,2h6v-1h-6l-2-2h-16l-9,9h-3l-3-3h-10Z" transform="translate(-4372 -2274)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1577" d="M4641,2291l-1-1h6l3,3h5v1h-5l-3-3Z" transform="translate(-4372 -2266)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1578" d="M4604,2301h9l3-3h8l2,2h-1l-1-1h-7l-3,3h-10Z" transform="translate(-4372 -2282)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1579" d="M4604,2307.042h10l4-4h3l2,2h12l1,1h9l2-2h9l-1,1h-8l-2,2h-9l-1-1h-12l-2-2h-3l-4,4h-10Z" transform="translate(-4372 -2292.042)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1580" d="M4604,2311h10l4-4h-1l-3,3h-10Z" transform="translate(-4372 -2300)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="路径 1581" d="M4618,2310l1-1h13l1,1h8l2-2h9l-1,1h-8l-2,2h-8l-1-1Z" transform="translate(-4370 -2301)" fill="rgba(17,255,241,.4)"/>
+    <path data-name="矩形 17912" transform="translate(265 30)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17924" transform="translate(232 30)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17913" transform="translate(268 24)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17914" transform="translate(281 27)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17915" transform="translate(283 32)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17916" transform="translate(247 29)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17917" transform="translate(233 23)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17918" transform="translate(280 19)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17919" transform="translate(282 12)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17920" transform="translate(254 13)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="路径 1583" d="M0,1H1L0,0H-1Z" transform="translate(253 17)" fill="#11fff1"/>
+    <path data-name="矩形 17921" transform="translate(232 10)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17922" transform="translate(248 8)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="矩形 17923" transform="translate(280 7)" fill="#11fff1" d="M0 0H2V1H0z"/>
+    <path data-name="路径 1582" d="M0,1H1L2,0H1Z" transform="translate(244 7)" fill="#11fff1"/>
+  </g>
+  <path data-name="路径 1584" d="M4734,2277l1,1h22l1-1Z" transform="translate(-4602 -2277)" fill="#11fff1"/>
+  <path data-name="路径 1585" d="M4734,2277l1,1h22l1-1Z" transform="rotate(180 2445 1158.5)" fill="#11fff1"/>
+</svg>
